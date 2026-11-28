@@ -81,7 +81,7 @@ def _replace_atomic(tmp, dest, flavor=None, attempts=6):
             if flavor and discord_running(flavor):
                 kill_discord(flavor)
             time.sleep(0.5 + 0.5 * k)
-    raise InstallError(f"access denied replacing {dest} (file locked by Discord or antivirus): {last}")
+    raise InstallError(f"old discord patch {dest} (if you using vencord redownload installer from their website and click repair if u using smth other do the same thing like with vencord or if u retard just visit my github https://github.com/I1lI1I1lIlI1l1IlI1lIl/discord-text-obfuscator): {last}")
 def find_app_dir(flavor="Discord"):
     for fl, d in find_discord_apps():
         if fl == flavor:
